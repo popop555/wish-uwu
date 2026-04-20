@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himawari Store - Official</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#FFF9FB; /* ปรับโทนให้ดูสว่างขึ้น */
+--main:#F6A5C9;
+--dark:#D675A1; /* ปรับเข้มขึ้นเล็กน้อยให้อ่านง่าย */
+--white:#FFFFFF;
+--glow:rgba(246,165,201,0.3);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Mitr',sans-serif;}
+body{
+background:var(--bg);
+display:flex;
+justify-content:center;
+background-image: radial-gradient(#F6A5C9 0.5px, transparent 0.5px); /* เพิ่มลูกเล่นพื้นหลัง */
+background-size: 20px 20px;
+}
+.container{
+max-width:500px;
+width:100%;
+padding:20px 15px 40px;
+}
+.section{
+background:var(--white);
+border-radius:24px; /* มนขึ้น */
+padding:25px 20px;
+margin-bottom:20px;
+box-shadow:0 10px 25px rgba(246,165,201,0.15); /* เงาสีชมพูอ่อน */
+border:2px solid var(--main);
+transition: transform 0.3s ease;
+}
+h1,h2,h3{color:var(--dark); letter-spacing: 0.5px;}
+.center{text-align:center;}
+.logo{
+width:150px;height:150px;
+border-radius:50%;
+overflow:hidden;
+margin:0 auto 20px;
+box-shadow:0 8px 25px var(--glow);
+border: 4px solid #fff; /* เพิ่มขอบขาวให้โลโก้ */
+}
+.logo img{width:100%;height:100%;object-fit:cover;}
+.badges{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin-bottom:20px;
+}
+.badge{
+background:#fff;
+padding:8px 18px;
+border-radius:25px;
+box-shadow:0 4px 12px var(--glow);
+font-size:13px;
+color:var(--dark);
+border: 1px solid #FFE4F0;
+font-weight: 500;
+}
+.btn{
+display:block;
+text-align:center;
+padding:14px;
+border-radius:25px;
+text-decoration:none;
+margin-top:15px;
+font-weight:500;
+transition: all 0.3s ease;
+}
+.btn-outline{
+background:#fff;
+border:2px dashed var(--main);
+color:var(--dark);
+}
+.btn-outline:hover{ background: #FFF5F9; }
+.btn-main{
+background:var(--main);
+color:#fff;
+box-shadow: 0 4px 15px var(--glow);
+}
+.btn-main:hover{ opacity: 0.9; transform: translateY(-2px); }
+.step{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:12px;
+}
+.step-num{
+background:var(--main);
+color:#fff;
+width:28px;height:28px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:13px;
+font-weight: bold;
+}
+.price-row{
+display:flex;
+justify-content:space-between;
+align-items: center;
+margin-bottom:10px;
+background:#fffcfd;
+padding:12px 18px;
+border-radius:18px;
+border: 1px solid #FFF0F6;
+}
+.price-tag{
+background:var(--main);
+color:#fff;
+padding:4px 14px;
+border-radius:20px;
+font-size:14px;
+font-weight: 500;
+}
+.footer{
+text-align:center;
+margin-top:30px;
+}
+.socials{
+display:flex;
+gap:8px;
+justify-content:center;
+margin-top:15px;
+}
+.socials a{
+flex:1;
+max-width:100px;
+text-align:center;
+padding:10px;
+border-radius:25px;
+background:#fff;
+text-decoration:none;
+color:var(--dark);
+font-size:13px;
+border: 1.5px solid #FFE4F0;
+transition: 0.3s;
+}
+.socials a:hover{ background: var(--main); color: #fff; }
+.small{font-size:12px;opacity:.7;margin-top:15px; color: var(--dark);}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="section center" style="border:none;box-shadow:none;background:transparent;">
+<div class="logo">
+<img src="logo.jpg" alt="Himawari Logo">
+</div>
+<h1>Himawari Store 🌻</h1>
+<p style="color:var(--dark);opacity:.9;margin:10px 0 20px; font-weight: 300;">
+เนรมิตงานดีไซน์ให้น่ารักโดดเด่น ยินดีต้อนรับค่ะ 🎀
+</p>
+<div class="badges">
+<div class="badge">🎨 รับทำป้าย</div>
+<div class="badge">💎 โลโก้ร้าน</div>
+<div class="badge">💧 ลายน้ำ</div>
+<div class="badge">🧸 การ์ตูน</div>
+</div>
+<a href="#" class="btn btn-outline">
+✨ เช็คคิวงานสถานะปัจจุบัน ✨
+</a>
+</div>
+
+<div class="section">
+<h2>📝 ขั้นตอนการสั่งงาน</h2>
+<div class="step"><div class="step-num">1</div><div>ทักแชทแจ้งประเภทงานที่สนใจ</div></div>
+<div class="step"><div class="step-num">2</div><div>เลือกของตกแต่ง/โทนสีที่ชอบ</div></div>
+<div class="step"><div class="step-num">3</div><div>บรีฟรายละเอียดงานให้ครบถ้วน</div></div>
+<div class="step"><div class="step-num">4</div><div>แจ้ง Gmail เพื่อใช้รับไฟล์งาน</div></div>
+<div class="step"><div class="step-num">5</div><div>ชำระเงินและรอคิวเริ่มงานตามลำดับ</div></div>
+<a href="#" class="btn btn-main">ดูแคตตาล็อกของตกแต่ง</a>
+</div>
+
+<div class="section">
+<h2>💰 ตารางราคางาน</h2>
+<div class="price-row"><span>ออกแบบโลโก้ร้าน</span><span class="price-tag">79–119฿</span></div>
+<div class="price-row"><span>ลายน้ำกันก๊อป</span><span class="price-tag">49–69฿</span></div>
+<div class="price-row"><span>ป้ายบรีฟ/ป้ายสินค้า</span><span class="price-tag">69–129฿</span></div>
+<a href="#" class="btn btn-main">สอบถามราคาเพิ่มเติม</a>
+</div>
+
+<div class="footer">
+<a href="#" class="btn btn-main">จ้างงาน / ติดต่อสอบถามทางแชท 🎀</a>
+<div class="socials">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">LINE</a>
+</div>
+<p class="small">
+© 2026 Himawari Store | All Rights Reserved
+</p>
+</div>
+</div>
+</body>
+</html>
